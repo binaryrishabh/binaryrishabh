@@ -15,7 +15,7 @@
 <rect x=".5" y=".5" width="1199" height="555" rx="24" fill="#131210" stroke="#34302a"/>
 
 <text x="48" y="60" class="lbl">COMPETITIVE PROGRAMMING · RATING HISTORY</text>
-<text x="1152" y="60" text-anchor="end" class="lbl">REFRESHED DAILY · 2026-12-01</text>
+<text x="1152" y="60" text-anchor="end" class="lbl">REFRESHED DAILY · 2026-12-02</text>
 <rect x="48" y="88" width="532" height="340" rx="18" fill="#1c1a17" filter="url(#puff)"/>
 <rect x="55" y="95" width="518" height="326" rx="13" fill="none" stroke="#f3efe62a" stroke-width="1.5" stroke-dasharray="5 4"/><rect x="620" y="88" width="532" height="340" rx="18" fill="#1c1a17" filter="url(#puff)"/>
 <rect x="627" y="95" width="518" height="326" rx="13" fill="none" stroke="#f3efe62a" stroke-width="1.5" stroke-dasharray="5 4"/>
@@ -38,8 +38,8 @@
 <text x="644" y="396" class="mono soft" font-size="10">JUN 2026</text>
 <text x="1128" y="396" text-anchor="end" class="mono soft" font-size="10">NOV 2026</text>
 <text x="48" y="472" class="mono soft" font-size="11" letter-spacing=".08em"><tspan class="ink">788</tspan> LEETCODE PROBLEMS SOLVED</text>
-<rect x="48.0" y="486" width="322.1" height="10" rx="5" fill="#4cc184"/><rect x="372.1" y="486" width="193.1" height="10" rx="5" fill="#e0a53a"/><rect x="567.2" y="486" width="10.8" height="10" rx="5" fill="#ef6a52"/>
-<text x="48" y="520" class="mono soft" font-size="10.5" letter-spacing=".06em"><tspan fill="#4cc184">●</tspan> 480 EASY   <tspan fill="#e0a53a">●</tspan> 289 MEDIUM   <tspan fill="#ef6a52">●</tspan> 19 HARD</text>
+<rect x="48.0" y="486" width="321.4" height="10" rx="5" fill="#4cc184"/><rect x="371.4" y="486" width="193.8" height="10" rx="5" fill="#e0a53a"/><rect x="567.2" y="486" width="10.8" height="10" rx="5" fill="#ef6a52"/>
+<text x="48" y="520" class="mono soft" font-size="10.5" letter-spacing=".06em"><tspan fill="#4cc184">●</tspan> 479 EASY   <tspan fill="#e0a53a">●</tspan> 290 MEDIUM   <tspan fill="#ef6a52">●</tspan> 19 HARD</text>
 <text x="620" y="472" class="mono soft" font-size="11" letter-spacing=".08em">DAILY PRACTICE</text>
 <text x="620" y="500" class="sans ink" font-size="15">Contest problems in C++, solved and kept in</text>
 <text x="620" y="521" class="sans acc" font-size="15" font-weight="600">github.com/binaryrishabh/C-4-DSA</text>
