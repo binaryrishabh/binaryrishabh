@@ -1,5 +1,5 @@
 {
- "total": 1878,
+ "total": 1894,
  "days": [
   [
    "2025-12-07",
@@ -1480,9 +1480,18 @@
   [
    "2026-12-11",
    0
+  ],
+  [
+   "2026-12-12",
+   16
   ]
  ],
  "recent": [
+  {
+   "repo": "lapwork_Windows",
+   "messageHeadline": "feat: performance lag fix, plus time adjustment, always-on voice with…",
+   "committedDate": "2026-12-12T15:31:50Z"
+  },
   {
    "repo": "InfraForge",
    "messageHeadline": "Turn off the Redis append-only file so a hard reset cannot leave a to…",
@@ -1497,11 +1506,6 @@
    "repo": "PlankRecipe",
    "messageHeadline": "feat(web): recipe browsing, My Kitchen, social cards, extension page",
    "committedDate": "2026-11-05T18:10:44Z"
-  },
-  {
-   "repo": "Paridhaan-your-fashion-stylist",
-   "messageHeadline": "Ignore .env and add .env.example",
-   "committedDate": "2026-11-05T16:21:17Z"
   }
  ],
  "leetcode": {
@@ -1596,7 +1600,7 @@
   ]
  },
  "atcoder": 1235,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "atcoderHistory": [
   [
    "2026-06-20",
