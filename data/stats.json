@@ -1,5 +1,5 @@
 {
- "total": 1922,
+ "total": 1927,
  "days": [
   [
    "2025-12-14",
@@ -1463,14 +1463,18 @@
   ],
   [
    "2026-12-14",
-   3
+   4
+  ],
+  [
+   "2026-12-15",
+   4
   ]
  ],
  "recent": [
   {
    "repo": "lapwork_Windows",
-   "messageHeadline": "fix(v3.8.2): resolve 1 Hz rAF Mini->Full freeze, serialize window mod…",
-   "committedDate": "2026-12-14T15:33:27Z"
+   "messageHeadline": "fix(voice,nudge): fix Local/Offline voice recognition and add dedicat…",
+   "committedDate": "2026-12-15T12:05:18Z"
   },
   {
    "repo": "InfraForge",
@@ -1580,7 +1584,7 @@
   ]
  },
  "atcoder": 1249,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "atcoderHistory": [
   [
    "2026-06-20",
